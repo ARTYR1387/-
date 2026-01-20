@@ -1,4 +1,6 @@
-﻿namespace App2
+﻿using Rasu2;
+
+namespace App2
 {
     class Program
     {
@@ -6,13 +8,8 @@
         {
            System.Console.WriteLine("Hello");
            System.Console.WriteLine("We are watching you!");  
+           Form .GetForm();
+           Console. ReadLine();
         }
     }
 }
-
-    
-   
-
-
-    
-
